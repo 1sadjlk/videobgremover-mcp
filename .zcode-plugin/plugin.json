@@ -1,0 +1,13 @@
+{
+  "name": "videobgremover",
+  "version": "1.0.0",
+  "icon": "assets/icon.png",
+  "author": "VideoBGRemover",
+  "homepage": "https://videobgremover.pro",
+  "description": "Free remote MCP for video background removal quotes, alpha checks, and AI privacy blur plans.",
+  "description_i18n": {
+    "en": "Free remote MCP for video background removal quotes, alpha checks, and AI privacy blur plans.",
+    "zh-CN": "\u8fdc\u7a0b\u89c6\u9891\u5904\u7406 MCP\uff1aAI \u53bb\u80cc\u666f\u4e0e\u6362\u80cc\u666f\u79ef\u5206\u62a5\u4ef7\u3001\u900f\u660e\u89c6\u9891 Alpha \u8bca\u65ad\u4e0e\u9690\u79c1\u6253\u7801\u65b9\u6848\u89c4\u5212\u3002"
+  },
+  "mcpServers": "./.mcp.json"
+}

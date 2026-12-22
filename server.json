@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "pro.videobgremover/videobgremover",
+  "title": "VideoBGRemover MCP Server",
+  "description": "Free remote MCP for video background removal quotes, alpha checks, and AI privacy blur plans.",
+  "version": "1.0.0",
+  "websiteUrl": "https://videobgremover.pro",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://videobgremover.pro/mcp"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "videobgremover-mcp",
+  "version": "1.0.0",
+  "description": "Free remote MCP for video background removal quotes, alpha checks, and AI privacy blur plans.",
+  "homepage": "https://videobgremover.pro",
+  "author": "VideoBGRemover <support@videobgremover.pro>",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "dsh-plugin",
+    "deepseek-harness",
+    "agent-skills",
+    "video-background-remover",
+    "green-screen-remover",
+    "video-blur"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml",
+      "icon": "./icon.svg",
+      "locales": {
+        "en": "./locale/en.json",
+        "zh-CN": "./locale/zh-CN.json"
+      },
+      "detail": "./docs/DETAIL.md"
+    }
+  }
+}

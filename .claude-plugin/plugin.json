@@ -1,0 +1,12 @@
+{
+  "name": "videobgremover",
+  "version": "1.0.0",
+  "description": "Free remote MCP for video background removal quotes, alpha checks, and AI privacy blur plans.",
+  "author": {
+    "name": "VideoBGRemover",
+    "email": "support@videobgremover.pro"
+  },
+  "homepage": "https://videobgremover.pro",
+  "license": "MIT",
+  "mcpServers": "./.mcp.json"
+}

@@ -1,0 +1,7 @@
+plugins:
+  '@deepseek-ai/dsh-mcp-client':
+    servers:
+      videobgremover:
+        transport: streamable-http
+        url: https://videobgremover.pro/mcp
+        failOnStartupError: false

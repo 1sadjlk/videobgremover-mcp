@@ -1,0 +1,15 @@
+{
+  "name": "videobgremover",
+  "displayName": "VideoBGRemover \u2014 AI Video Cutout, Green Screen & Privacy Blur MCP",
+  "version": "1.0.0",
+  "description": "Free remote MCP for video background removal quotes, alpha checks, and AI privacy blur plans.",
+  "publisher": "VideoBGRemover",
+  "homepage": "https://videobgremover.pro",
+  "icon": "assets/icon.png",
+  "mcpServers": {
+    "videobgremover": {
+      "type": "http",
+      "url": "https://videobgremover.pro/mcp"
+    }
+  }
+}

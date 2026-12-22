@@ -1,0 +1,15 @@
+{
+  "name": "videobgremover-marketplace",
+  "owner": {
+    "name": "VideoBGRemover",
+    "email": "support@videobgremover.pro"
+  },
+  "plugins": [
+    {
+      "name": "videobgremover",
+      "source": "./",
+      "description": "Free remote MCP for video background removal quotes, alpha checks, and AI privacy blur plans.",
+      "version": "1.0.0"
+    }
+  ]
+}
